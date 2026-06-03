@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# RL training and evaluation artifacts
+checkpoints/
+best_model/
+eval_logs/
+*.zip
+
+# Generated metrics and plots
+*_plot.png
+benchmark_plot.png
+metrics_report.csv
+metrics_compare_data.csv
